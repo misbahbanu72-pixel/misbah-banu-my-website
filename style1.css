@@ -1,0 +1,163 @@
+
+.biodata-page {
+    margin: 0;
+    background: #f3f6fa;
+    color: #263547;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+}
+
+.biodata-page *,
+.biodata-page *::before,
+.biodata-page *::after {
+    box-sizing: border-box;
+}
+
+.biodata-page header {
+    display: block;
+    padding: 28px 20px;
+    background: #173b65;
+    color: white;
+    text-align: center;
+}
+
+.biodata-page header h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+}
+
+.biodata-page header p {
+    margin: 5px 0 0;
+    color: #e2eaf2;
+}
+
+.biodata-page .container {
+    width: min(900px, calc(100% - 32px));
+    margin: 30px auto;
+    padding: 8px 32px;
+    background: white;
+    border: 1px solid #e7edf2;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgb(31 55 78 / 7%);
+}
+
+.biodata-page section {
+    padding: 24px 0;
+    border-bottom: 1px solid #d8e0e8;
+}
+
+.biodata-page section:last-child {
+    border-bottom: 0;
+}
+
+.biodata-page section h2 {
+    margin: 0 0 14px;
+    color: #173b65;
+    font-size: 1.15rem;
+}
+
+.biodata-page .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.biodata-page table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.biodata-page th,
+.biodata-page td {
+    padding: 10px 12px;
+    border: 1px solid #d8e0e8;
+    vertical-align: top;
+}
+
+.biodata-page .details-table th {
+    width: 30%;
+    background: #f5f8fb;
+    font-weight: 600;
+}
+
+.biodata-page .education-table thead {
+    background: #eaf2f8;
+}
+
+.biodata-page a {
+    color: #2878a8;
+    overflow-wrap: anywhere;
+}
+
+.biodata-page .hobbies-list {
+    margin: 0;
+    padding-left: 22px;
+    color: #607080;
+}
+
+.biodata-page .hobbies-list li {
+    padding: 3px 0;
+}
+
+.biodata-page .declaration p {
+    margin: 0;
+    color: #607080;
+}
+
+.biodata-page .signature-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 36px;
+    margin: 20px 0 0;
+}
+
+.biodata-page .signature-details div {
+    display: flex;
+    gap: 7px;
+}
+
+.biodata-page .signature-details dt {
+    font-weight: 700;
+}
+
+.biodata-page .signature-details dd {
+    margin: 0;
+    color: #607080;
+}
+
+.biodata-page footer {
+    padding: 16px;
+    color: #607080;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.biodata-page footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .biodata-page .container {
+        width: calc(100% - 20px);
+        margin: 16px auto;
+        padding: 4px 16px;
+    }
+
+    .biodata-page section {
+        padding: 18px 0;
+    }
+
+    .biodata-page th,
+    .biodata-page td {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .biodata-page .details-table th {
+        width: 38%;
+    }
+
+    .biodata-page .education-table {
+        min-width: 520px;
+    }
+}
